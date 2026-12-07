@@ -105,7 +105,7 @@ export const siteConfig = {
       link: "https://www.hengyijiyuan.com/",
       bullets: [
         "RISC-V Agent CPU 的 UEFI 固件与操作系统软件生态",
-        "同时学习芯片设计 — 关注开源 <a href='https://github.com/OpenXiangShan/XiangShan' target='_blank' rel='noopener noreferrer' style='color:#1d4ed8;text-decoration:underline'>香山昆明湖 V3</a> RISC-V 核（北京开源芯片研究院）与清华何虎教授的 <a href='https://github.com/THU-DSP-LAB/ventus-gpgpu' target='_blank' rel='noopener noreferrer' style='color:#1d4ed8;text-decoration:underline'>乘影（Ventus）GPGPU</a>",
+        "同时学习芯片微架构理论，知识结构下沉",
       ],
     },
     {
