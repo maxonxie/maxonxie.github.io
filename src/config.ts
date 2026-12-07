@@ -104,7 +104,7 @@ export const siteConfig = {
       dateRange: "2026.10 – Present",
       link: "https://www.hengyijiyuan.com/",
       bullets: [
-        "UEFI firmware and OS software ecosystem for RISC-V Agent CPUs",
+        "UEFI firmware and OS software ecosystem for RISC-V Agent CPUs, including Linux kernel, GCC, LLVM, edk2, edk2-platforms, OpenSBI",
         "Also studying chip microarchitecture theory, deepening the knowledge foundation — following the open-source <a href='https://github.com/OpenXiangShan/XiangShan' target='_blank' rel='noopener noreferrer' style='color:#1d4ed8;text-decoration:underline'>XiangShan Kunminghu V3</a> RISC-V core (Beijing Institute of Open Source Chip) and Tsinghua Prof. He Hu's <a href='https://github.com/THU-DSP-LAB/ventus-gpgpu' target='_blank' rel='noopener noreferrer' style='color:#1d4ed8;text-decoration:underline'>Chengying (Ventus) GPGPU</a>",
       ],
     },
